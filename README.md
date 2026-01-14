@@ -3,7 +3,8 @@
 A simple, real-time web application that analyzes the sentiment of user text. Built using **Python**, **Streamlit**, and **TextBlob** for Natural Language Processing.
 
 ## 🚀 Demo
-*(You can add a screenshot of your app here later. For now, you can leave this blank or delete this line)*
+**<img width="1366" height="647" alt="Demo" src="https://github.com/user-attachments/assets/f9829449-2550-4bb1-93b4-f38abbd94aec" />**
+
 
 ## 🧐 What it does
 This application takes a sentence entered by the user and processes it using NLP techniques to determine the emotional tone. It returns:
